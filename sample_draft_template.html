@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Newsletter Template</title>
+  <style>
+    body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+    table { border-collapse: collapse !important; }
+    body { margin: 0 !important; padding: 0 !important; width: 100% !important; background-color: #f4f4f4; }
+    @media screen and (max-width: 600px) {
+      .mobile-padding { padding: 15px !important; }
+      .img-max { width: 100% !important; max-width: 100% !important; height: auto !important; }
+      .mobile-font-lg { font-size: 28px !important; line-height: 36px !important; }
+    }
+  </style>
+</head>
+<body style="margin: 0 !important; padding: 0 !important; background-color: #f4f4f4;">
+  <div style="display: none; font-size: 1px; color: #fefefe; line-height: 1px; font-family: Arial, sans-serif; max-height: 0; max-width: 0; opacity: 0; overflow: hidden;">
+    A short newsletter update for your team.
+  </div>
+
+  <table border="0" cellpadding="0" cellspacing="0" width="100%">
+    <tr>
+      <td bgcolor="#f4f4f4" align="center" style="padding: 20px 0;">
+        <table border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 600px;">
+          <tr>
+            <td bgcolor="#ffffff" align="center" style="padding: 30px 30px 0 30px; font-family: Arial, sans-serif; color: #333333;">
+              <h1 class="mobile-font-lg" style="margin: 0; font-size: 36px; font-weight: 700; line-height: 42px;">
+                DEMO NEWSLETTER
+              </h1>
+              <p style="margin: 10px 0 0 0; font-size: 18px; line-height: 28px; color: #666666;">
+                A clean sample template for portfolio use
+              </p>
+            </td>
+          </tr>
+
+          <tr>
+            <td bgcolor="#ffffff" align="center" style="padding: 20px 30px;">
+              <img src="https://dummyimage.com/540x260/e8eef5/334155.png&amp;text=Newsletter+Image" width="540" style="display: block; max-width: 100%;" class="img-max" alt="Newsletter sample image">
+            </td>
+          </tr>
+
+          <tr>
+            <td bgcolor="#ffffff" align="left" class="mobile-padding" style="padding: 30px; font-family: Arial, sans-serif; font-size: 16px; line-height: 24px; color: #333333;">
+              <p style="margin-top: 0;">Hi {{name}},</p>
+              <p>We are reaching out with a short update for {{company}}.</p>
+              <p>This sample email keeps the template generic so it is safe to publish in a public GitHub repository.</p>
+            </td>
+          </tr>
+
+          <tr>
+            <td bgcolor="#ffffff" align="center" style="padding: 0 30px 30px 30px;">
+              <table border="0" cellspacing="0" cellpadding="0" role="presentation">
+                <tr>
+                  <td align="center" style="border-radius: 5px;" bgcolor="#2563EB">
+                    <a href="https://wa.me/{phone}?text={wa_text}"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       style="font-size: 18px; font-family: Arial, sans-serif; color: #ffffff; text-decoration: none; padding: 14px 22px; border-radius: 5px; border: 1px solid #2563EB; display: inline-block;">
+                      {{CtaLabel}}
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

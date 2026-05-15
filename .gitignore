@@ -1,0 +1,22 @@
+# Local Apps Script credentials and clasp settings
+.clasp.json
+.clasprc.json
+
+# Environment files
+.env
+.env.*
+
+# Dependencies and generated output
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
